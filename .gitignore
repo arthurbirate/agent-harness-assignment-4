@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local assignment references
+/assignment_03_instructions.md
+/assignment_04_instructions.md
+
+# Local data and credentials
+/data/raw/
+/data/processed/
+.env
+.env.*
+.aws/
+*.pem
+*.key

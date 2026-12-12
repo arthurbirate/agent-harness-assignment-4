@@ -1,0 +1,847 @@
+{
+  "model_version": "queens-2025-run03-v1",
+  "model_fits": 0,
+  "holdout_scoring_calls": 0,
+  "development_brier": {
+    "mean_monthly": 0.19373609084473575,
+    "pooled": 0.19372006996016655
+  },
+  "holdout_brier": 0.18679528518744515,
+  "explainability": {
+    "intercept": 0.30755151047963525,
+    "global_coefficients": {
+      "areas__building_floor_area": 0.8253305341234467,
+      "areas__lot_area": 0.5713163817537472,
+      "numeric__building_age": -0.12781970474499296,
+      "numeric__residential_unit_count": 0.19782158382152423,
+      "categorical__building_type_A0": -0.023811866633379246,
+      "categorical__building_type_A1": -0.14639097479882765,
+      "categorical__building_type_A2": -0.060652585789232924,
+      "categorical__building_type_A3": -0.5793460217841342,
+      "categorical__building_type_A5": -0.7004203318420442,
+      "categorical__building_type_A6": -0.2739311709927268,
+      "categorical__building_type_A7": -0.5814223080608509,
+      "categorical__building_type_A8": 0.16566232938896513,
+      "categorical__building_type_A9": -0.6719227406514117,
+      "categorical__building_type_B1": 0.0923194804035803,
+      "categorical__building_type_B2": -0.015322785620531144,
+      "categorical__building_type_B3": -0.026140367247262705,
+      "categorical__building_type_B9": -0.6348738064511565,
+      "categorical__building_type_C0": -0.09975943753133149,
+      "categorical__building_type_S0": 0.3412685193751109,
+      "categorical__building_type_S1": 0.07492177256612322,
+      "categorical__building_type_S2": 0.9714764673990577,
+      "categorical__building_type_V0": 2.299192626759724,
+      "categorical__zip_code_11001": 0.12906742714809943,
+      "categorical__zip_code_11004": 0.3310173870980841,
+      "categorical__zip_code_11101": -0.003705890609900766,
+      "categorical__zip_code_11102": -0.47912952927654073,
+      "categorical__zip_code_11103": -0.2129126056641741,
+      "categorical__zip_code_11104": 1.3349954100178907,
+      "categorical__zip_code_11105": -0.3438483672587544,
+      "categorical__zip_code_11106": -0.2771742893870401,
+      "categorical__zip_code_11354": -0.7620333547968147,
+      "categorical__zip_code_11355": -0.3428749344536224,
+      "categorical__zip_code_11356": -0.37271624765500333,
+      "categorical__zip_code_11357": -0.402210055800029,
+      "categorical__zip_code_11358": -0.04883957836067754,
+      "categorical__zip_code_11360": -0.6102123167163566,
+      "categorical__zip_code_11361": 0.14588018703952427,
+      "categorical__zip_code_11362": -0.46209974975005486,
+      "categorical__zip_code_11363": -1.1198918698187916,
+      "categorical__zip_code_11364": -0.2452685586982144,
+      "categorical__zip_code_11365": 0.008874614508008236,
+      "categorical__zip_code_11366": 0.4638751334736173,
+      "categorical__zip_code_11367": 0.7588354575696954,
+      "categorical__zip_code_11368": -0.8122859132618302,
+      "categorical__zip_code_11369": -0.056514706020037477,
+      "categorical__zip_code_11370": -0.2653913450140632,
+      "categorical__zip_code_11372": -0.49667320176450197,
+      "categorical__zip_code_11373": -0.6499888587012851,
+      "categorical__zip_code_11374": 0.49487140697477533,
+      "categorical__zip_code_11375": 0.3075731966655612,
+      "categorical__zip_code_11377": 0.1862156389761387,
+      "categorical__zip_code_11378": 0.1562004004866865,
+      "categorical__zip_code_11379": 1.0560364050203004,
+      "categorical__zip_code_11385": 0.11323818937504018,
+      "categorical__zip_code_11411": 0.2630093648873088,
+      "categorical__zip_code_11412": 0.30307465873590483,
+      "categorical__zip_code_11413": 0.360025353238063,
+      "categorical__zip_code_11414": -0.47577020812876053,
+      "categorical__zip_code_11415": -0.28777535729428155,
+      "categorical__zip_code_11416": 0.13561828122508815,
+      "categorical__zip_code_11417": 0.7376020670284703,
+      "categorical__zip_code_11418": 0.08988924981097178,
+      "categorical__zip_code_11419": 0.3269514547638317,
+      "categorical__zip_code_11420": 0.8372321094283546,
+      "categorical__zip_code_11421": 0.2865728773838594,
+      "categorical__zip_code_11422": -0.15985122002441512,
+      "categorical__zip_code_11423": -0.6469333712363351,
+      "categorical__zip_code_11426": 0.18777366696290718,
+      "categorical__zip_code_11427": 0.48986525771111517,
+      "categorical__zip_code_11428": 0.642916039842935,
+      "categorical__zip_code_11429": -0.09762780000726794,
+      "categorical__zip_code_11432": -0.8653627033623964,
+      "categorical__zip_code_11433": 0.40500254965785865,
+      "categorical__zip_code_11434": 0.5831630954384525,
+      "categorical__zip_code_11435": -0.19627440485772524,
+      "categorical__zip_code_11436": 0.9745199132086616,
+      "categorical__zip_code_11691": -0.7352892163784863,
+      "categorical__zip_code_11692": -0.6162976298949563,
+      "categorical__zip_code_11693": 0.7577109087508818,
+      "categorical__zip_code_11694": -0.8574699491350665,
+      "categorical__zip_code_11697": 0.16566232938896513
+    },
+    "categorical_contrasts": {
+      "building_type: A3 vs A1": {
+        "log_odds_difference": -0.4329550469853065,
+        "odds_ratio": 0.6485896472096006
+      },
+      "zip_code: 11375 vs 11373": {
+        "log_odds_difference": 0.9575620553668462,
+        "odds_ratio": 2.605337057124532
+      }
+    },
+    "reference_transformed_means": {
+      "areas__building_floor_area": 2.2236986557677696e-16,
+      "areas__lot_area": 5.325872121791919e-16,
+      "numeric__building_age": 2.5701012498768883e-16,
+      "numeric__residential_unit_count": -1.2559397966072083e-15,
+      "categorical__building_type_A0": 0.029866666666666587,
+      "categorical__building_type_A1": 0.2690666666666671,
+      "categorical__building_type_A2": 0.10506666666666614,
+      "categorical__building_type_A3": 0.011733333333333337,
+      "categorical__building_type_A5": 0.14479999999999923,
+      "categorical__building_type_A6": 0.0013333333333333335,
+      "categorical__building_type_A7": 0.0010666666666666667,
+      "categorical__building_type_A8": 0.007200000000000002,
+      "categorical__building_type_A9": 0.013866666666666671,
+      "categorical__building_type_B1": 0.08746666666666625,
+      "categorical__building_type_B2": 0.10826666666666612,
+      "categorical__building_type_B3": 0.10906666666666612,
+      "categorical__building_type_B9": 0.008000000000000002,
+      "categorical__building_type_C0": 0.07573333333333299,
+      "categorical__building_type_S0": 0.0005333333333333334,
+      "categorical__building_type_S1": 0.007733333333333336,
+      "categorical__building_type_S2": 0.014666666666666672,
+      "categorical__building_type_V0": 0.0045333333333333345,
+      "categorical__zip_code_11001": 0.004000000000000001,
+      "categorical__zip_code_11004": 0.008800000000000002,
+      "categorical__zip_code_11101": 0.005066666666666668,
+      "categorical__zip_code_11102": 0.003200000000000001,
+      "categorical__zip_code_11103": 0.009600000000000003,
+      "categorical__zip_code_11104": 0.003466666666666668,
+      "categorical__zip_code_11105": 0.012000000000000004,
+      "categorical__zip_code_11106": 0.006666666666666669,
+      "categorical__zip_code_11354": 0.010133333333333336,
+      "categorical__zip_code_11355": 0.01893333333333332,
+      "categorical__zip_code_11356": 0.015466666666666672,
+      "categorical__zip_code_11357": 0.0389333333333332,
+      "categorical__zip_code_11358": 0.03253333333333324,
+      "categorical__zip_code_11360": 0.008266666666666669,
+      "categorical__zip_code_11361": 0.025066666666666616,
+      "categorical__zip_code_11362": 0.009600000000000003,
+      "categorical__zip_code_11363": 0.006666666666666669,
+      "categorical__zip_code_11364": 0.02266666666666663,
+      "categorical__zip_code_11365": 0.01786666666666666,
+      "categorical__zip_code_11366": 0.014666666666666672,
+      "categorical__zip_code_11367": 0.015200000000000005,
+      "categorical__zip_code_11368": 0.01839999999999999,
+      "categorical__zip_code_11369": 0.017066666666666664,
+      "categorical__zip_code_11370": 0.01066666666666667,
+      "categorical__zip_code_11372": 0.005600000000000002,
+      "categorical__zip_code_11373": 0.015466666666666672,
+      "categorical__zip_code_11374": 0.01066666666666667,
+      "categorical__zip_code_11375": 0.01839999999999999,
+      "categorical__zip_code_11377": 0.01999999999999998,
+      "categorical__zip_code_11378": 0.023999999999999955,
+      "categorical__zip_code_11379": 0.026666666666666606,
+      "categorical__zip_code_11385": 0.03306666666666657,
+      "categorical__zip_code_11411": 0.01999999999999998,
+      "categorical__zip_code_11412": 0.0389333333333332,
+      "categorical__zip_code_11413": 0.04053333333333319,
+      "categorical__zip_code_11414": 0.016533333333333334,
+      "categorical__zip_code_11415": 0.001866666666666667,
+      "categorical__zip_code_11416": 0.013333333333333338,
+      "categorical__zip_code_11417": 0.02159999999999997,
+      "categorical__zip_code_11418": 0.013066666666666671,
+      "categorical__zip_code_11419": 0.017599999999999994,
+      "categorical__zip_code_11420": 0.02639999999999994,
+      "categorical__zip_code_11421": 0.01733333333333333,
+      "categorical__zip_code_11422": 0.02159999999999997,
+      "categorical__zip_code_11423": 0.019733333333333315,
+      "categorical__zip_code_11426": 0.017599999999999994,
+      "categorical__zip_code_11427": 0.015466666666666672,
+      "categorical__zip_code_11428": 0.01146666666666667,
+      "categorical__zip_code_11429": 0.020266666666666645,
+      "categorical__zip_code_11432": 0.01626666666666667,
+      "categorical__zip_code_11433": 0.0274666666666666,
+      "categorical__zip_code_11434": 0.0450666666666665,
+      "categorical__zip_code_11435": 0.017599999999999994,
+      "categorical__zip_code_11436": 0.018666666666666654,
+      "categorical__zip_code_11691": 0.01999999999999998,
+      "categorical__zip_code_11692": 0.008266666666666669,
+      "categorical__zip_code_11693": 0.006666666666666669,
+      "categorical__zip_code_11694": 0.01066666666666667,
+      "categorical__zip_code_11697": 0.007200000000000002
+    },
+    "local_example": {
+      "property": "108-47 Jewel Avenue",
+      "sale_date": "2025-06-15",
+      "features": {
+        "building_age": 95,
+        "building_type": "A3",
+        "zip_code": "11375",
+        "residential_unit_count": 1,
+        "building_floor_area": 2614.0,
+        "lot_area": 5000.0
+      },
+      "reference_log_odds": 0.2301699155702322,
+      "reference_probability": 0.5572897762160661,
+      "contributions_log_odds": {
+        "building_age": -0.05757579764360123,
+        "building_type": -0.43190835017525014,
+        "zip_code": 0.2375171199660804,
+        "residential_unit_count": -0.14961122298703597,
+        "building_floor_area": 1.028460594228178,
+        "lot_area": 0.7337189752126209
+      },
+      "prediction_log_odds": 1.590771234171224,
+      "reconstructed_probability": 0.8307245826436028,
+      "pipeline_probability": 0.8307245826436028,
+      "absolute_error": 0.0,
+      "absolute_tolerance": 1e-12
+    }
+  },
+  "class_counts": {
+    "development": {
+      "0": 1720,
+      "1": 2030
+    },
+    "holdout": {
+      "0": 1944,
+      "1": 2200
+    }
+  },
+  "psi_method": {
+    "numeric_bins": "Development nonmissing quintiles. Duplicate cuts collapse. Intervals are open on the left and closed on the right, with infinite outer bounds.",
+    "zip_buckets": "One bucket per development ZIP and a separate unseen bucket.",
+    "missing_bucket": "Separate bucket for each feature.",
+    "zero_counts": "Add 0.5 to every bucket in both splits before normalizing. Displayed counts and shares are unsmoothed.",
+    "formula": "Sum (holdout share - development share) * ln(holdout share / development share) over smoothed buckets."
+  },
+  "psi": {
+    "building_floor_area": {
+      "inner_boundaries": [
+        1216.0,
+        1444.0,
+        1762.0,
+        2268.0
+      ],
+      "psi": 0.0019309925111844841,
+      "buckets": [
+        {
+          "bucket": "(-inf, 1216]",
+          "development_count": 763,
+          "holdout_count": 840,
+          "development_share": 0.20346666666666666,
+          "holdout_share": 0.20270270270270271,
+          "psi_contribution": 2.8491422840034974e-06
+        },
+        {
+          "bucket": "(1216, 1444]",
+          "development_count": 720,
+          "holdout_count": 823,
+          "development_share": 0.192,
+          "holdout_share": 0.1986003861003861,
+          "psi_contribution": 0.00022292064211765732
+        },
+        {
+          "bucket": "(1444, 1762]",
+          "development_count": 745,
+          "holdout_count": 788,
+          "development_share": 0.19866666666666666,
+          "holdout_share": 0.19015444015444016,
+          "psi_contribution": 0.000372054493234655
+        },
+        {
+          "bucket": "(1762, 2268]",
+          "development_count": 737,
+          "holdout_count": 863,
+          "development_share": 0.19653333333333334,
+          "holdout_share": 0.20825289575289574,
+          "psi_contribution": 0.0006781814238343333
+        },
+        {
+          "bucket": "(2268, inf]",
+          "development_count": 741,
+          "holdout_count": 790,
+          "development_share": 0.1976,
+          "holdout_share": 0.19063706563706564,
+          "psi_contribution": 0.0002492810401128321
+        },
+        {
+          "bucket": "missing",
+          "development_count": 44,
+          "holdout_count": 40,
+          "development_share": 0.011733333333333333,
+          "holdout_share": 0.009652509652509652,
+          "psi_contribution": 0.0004057057696010029
+        }
+      ]
+    },
+    "lot_area": {
+      "inner_boundaries": [
+        2000.0,
+        2500.0,
+        3200.0,
+        4000.0
+      ],
+      "psi": 0.003230494877148108,
+      "buckets": [
+        {
+          "bucket": "(-inf, 2000]",
+          "development_count": 874,
+          "holdout_count": 937,
+          "development_share": 0.23306666666666667,
+          "holdout_share": 0.22611003861003862,
+          "psi_contribution": 0.00021023879148522452
+        },
+        {
+          "bucket": "(2000, 2500]",
+          "development_count": 734,
+          "holdout_count": 830,
+          "development_share": 0.19573333333333334,
+          "holdout_share": 0.20028957528957528,
+          "psi_contribution": 0.00010480620995993892
+        },
+        {
+          "bucket": "(2500, 3200]",
+          "development_count": 638,
+          "holdout_count": 649,
+          "development_share": 0.17013333333333333,
+          "holdout_share": 0.15661196911196912,
+          "psi_contribution": 0.0011180414190007015
+        },
+        {
+          "bucket": "(3200, 4000]",
+          "development_count": 797,
+          "holdout_count": 956,
+          "development_share": 0.21253333333333332,
+          "holdout_share": 0.2306949806949807,
+          "psi_contribution": 0.0014879059816259167
+        },
+        {
+          "bucket": "(4000, inf]",
+          "development_count": 680,
+          "holdout_count": 748,
+          "development_share": 0.18133333333333335,
+          "holdout_share": 0.1805019305019305,
+          "psi_contribution": 3.805178678934015e-06
+        },
+        {
+          "bucket": "missing",
+          "development_count": 27,
+          "holdout_count": 24,
+          "development_share": 0.0072,
+          "holdout_share": 0.005791505791505791,
+          "psi_contribution": 0.0003056972963973924
+        }
+      ]
+    },
+    "zip_code": {
+      "psi": 0.02737408219056481,
+      "buckets": [
+        {
+          "bucket": "11001",
+          "development_count": 15,
+          "holdout_count": 16,
+          "development_share": 0.004,
+          "holdout_share": 0.003861003861003861,
+          "psi_contribution": 5.398131590881607e-06
+        },
+        {
+          "bucket": "11004",
+          "development_count": 33,
+          "holdout_count": 29,
+          "development_share": 0.0088,
+          "holdout_share": 0.006998069498069498,
+          "psi_contribution": 0.000406094340310336
+        },
+        {
+          "bucket": "11101",
+          "development_count": 19,
+          "holdout_count": 12,
+          "development_share": 0.005066666666666666,
+          "holdout_share": 0.0028957528957528956,
+          "psi_contribution": 0.0011766599347489658
+        },
+        {
+          "bucket": "11102",
+          "development_count": 12,
+          "holdout_count": 20,
+          "development_share": 0.0032,
+          "holdout_share": 0.004826254826254826,
+          "psi_contribution": 0.0006346041873782833
+        },
+        {
+          "bucket": "11103",
+          "development_count": 36,
+          "holdout_count": 31,
+          "development_share": 0.0096,
+          "holdout_share": 0.0074806949806949805,
+          "psi_contribution": 0.0005197889750919053
+        },
+        {
+          "bucket": "11104",
+          "development_count": 13,
+          "holdout_count": 20,
+          "development_share": 0.0034666666666666665,
+          "holdout_share": 0.004826254826254826,
+          "psi_contribution": 0.00042685978261213295
+        },
+        {
+          "bucket": "11105",
+          "development_count": 45,
+          "holdout_count": 48,
+          "development_share": 0.012,
+          "holdout_share": 0.011583011583011582,
+          "psi_contribution": 1.472474719195949e-05
+        },
+        {
+          "bucket": "11106",
+          "development_count": 25,
+          "holdout_count": 19,
+          "development_share": 0.006666666666666667,
+          "holdout_share": 0.004584942084942085,
+          "psi_contribution": 0.0007619635029604507
+        },
+        {
+          "bucket": "11354",
+          "development_count": 38,
+          "holdout_count": 45,
+          "development_share": 0.010133333333333333,
+          "holdout_share": 0.01085907335907336,
+          "psi_contribution": 4.8605333914568176e-05
+        },
+        {
+          "bucket": "11355",
+          "development_count": 71,
+          "holdout_count": 85,
+          "development_share": 0.018933333333333333,
+          "holdout_share": 0.020511583011583012,
+          "psi_contribution": 0.00012499119642809183
+        },
+        {
+          "bucket": "11356",
+          "development_count": 58,
+          "holdout_count": 67,
+          "development_share": 0.015466666666666667,
+          "holdout_share": 0.016167953667953667,
+          "psi_contribution": 3.0574071308695936e-05
+        },
+        {
+          "bucket": "11357",
+          "development_count": 146,
+          "holdout_count": 164,
+          "development_share": 0.038933333333333334,
+          "holdout_share": 0.03957528957528957,
+          "psi_contribution": 1.095960894945343e-05
+        },
+        {
+          "bucket": "11358",
+          "development_count": 122,
+          "holdout_count": 121,
+          "development_share": 0.03253333333333333,
+          "holdout_share": 0.0291988416988417,
+          "psi_contribution": 0.00035397384155870846
+        },
+        {
+          "bucket": "11360",
+          "development_count": 31,
+          "holdout_count": 32,
+          "development_share": 0.008266666666666667,
+          "holdout_share": 0.007722007722007722,
+          "psi_contribution": 3.7124533468762274e-05
+        },
+        {
+          "bucket": "11361",
+          "development_count": 94,
+          "holdout_count": 96,
+          "development_share": 0.025066666666666668,
+          "holdout_share": 0.023166023166023165,
+          "psi_contribution": 0.00014701880163968728
+        },
+        {
+          "bucket": "11362",
+          "development_count": 36,
+          "holdout_count": 54,
+          "development_share": 0.0096,
+          "holdout_share": 0.013030888030888031,
+          "psi_contribution": 0.001026146017726417
+        },
+        {
+          "bucket": "11363",
+          "development_count": 25,
+          "holdout_count": 22,
+          "development_share": 0.006666666666666667,
+          "holdout_share": 0.005308880308880309,
+          "psi_contribution": 0.0003039895931128751
+        },
+        {
+          "bucket": "11364",
+          "development_count": 85,
+          "holdout_count": 104,
+          "development_share": 0.02266666666666667,
+          "holdout_share": 0.025096525096525095,
+          "psi_contribution": 0.00024539178355304853
+        },
+        {
+          "bucket": "11365",
+          "development_count": 67,
+          "holdout_count": 85,
+          "development_share": 0.017866666666666666,
+          "holdout_share": 0.020511583011583012,
+          "psi_contribution": 0.0003605176693504897
+        },
+        {
+          "bucket": "11366",
+          "development_count": 55,
+          "holdout_count": 53,
+          "development_share": 0.014666666666666666,
+          "holdout_share": 0.01278957528957529,
+          "psi_contribution": 0.00025329912768252315
+        },
+        {
+          "bucket": "11367",
+          "development_count": 57,
+          "holdout_count": 72,
+          "development_share": 0.0152,
+          "holdout_share": 0.017374517374517374,
+          "psi_contribution": 0.00028625039068936784
+        },
+        {
+          "bucket": "11368",
+          "development_count": 69,
+          "holdout_count": 76,
+          "development_share": 0.0184,
+          "holdout_share": 0.01833976833976834,
+          "psi_contribution": 1.8494798465867759e-07
+        },
+        {
+          "bucket": "11369",
+          "development_count": 64,
+          "holdout_count": 53,
+          "development_share": 0.017066666666666667,
+          "holdout_share": 0.01278957528957529,
+          "psi_contribution": 0.0012146815882589205
+        },
+        {
+          "bucket": "11370",
+          "development_count": 40,
+          "holdout_count": 37,
+          "development_share": 0.010666666666666666,
+          "holdout_share": 0.008928571428571428,
+          "psi_contribution": 0.00030460907894669473
+        },
+        {
+          "bucket": "11372",
+          "development_count": 21,
+          "holdout_count": 18,
+          "development_share": 0.0056,
+          "holdout_share": 0.004343629343629344,
+          "psi_contribution": 0.0003131250034995712
+        },
+        {
+          "bucket": "11373",
+          "development_count": 58,
+          "holdout_count": 67,
+          "development_share": 0.015466666666666667,
+          "holdout_share": 0.016167953667953667,
+          "psi_contribution": 3.0574071308695936e-05
+        },
+        {
+          "bucket": "11374",
+          "development_count": 40,
+          "holdout_count": 35,
+          "development_share": 0.010666666666666666,
+          "holdout_share": 0.008445945945945946,
+          "psi_contribution": 0.0005100416694805363
+        },
+        {
+          "bucket": "11375",
+          "development_count": 69,
+          "holdout_count": 89,
+          "development_share": 0.0184,
+          "holdout_share": 0.021476833976833976,
+          "psi_contribution": 0.0004699138038052815
+        },
+        {
+          "bucket": "11377",
+          "development_count": 75,
+          "holdout_count": 91,
+          "development_share": 0.02,
+          "holdout_share": 0.02195945945945946,
+          "psi_contribution": 0.00018128616874547773
+        },
+        {
+          "bucket": "11378",
+          "development_count": 90,
+          "holdout_count": 99,
+          "development_share": 0.024,
+          "holdout_share": 0.02388996138996139,
+          "psi_contribution": 4.4796042590138065e-07
+        },
+        {
+          "bucket": "11379",
+          "development_count": 100,
+          "holdout_count": 104,
+          "development_share": 0.02666666666666667,
+          "holdout_share": 0.025096525096525095,
+          "psi_contribution": 9.321982517543455e-05
+        },
+        {
+          "bucket": "11385",
+          "development_count": 124,
+          "holdout_count": 133,
+          "development_share": 0.03306666666666667,
+          "holdout_share": 0.03209459459459459,
+          "psi_contribution": 2.7942150091289126e-05
+        },
+        {
+          "bucket": "11411",
+          "development_count": 75,
+          "holdout_count": 68,
+          "development_share": 0.02,
+          "holdout_share": 0.016409266409266408,
+          "psi_contribution": 0.0006996607840044084
+        },
+        {
+          "bucket": "11412",
+          "development_count": 146,
+          "holdout_count": 140,
+          "development_share": 0.038933333333333334,
+          "holdout_share": 0.033783783783783786,
+          "psi_contribution": 0.0007181386445788677
+        },
+        {
+          "bucket": "11413",
+          "development_count": 152,
+          "holdout_count": 149,
+          "development_share": 0.04053333333333333,
+          "holdout_share": 0.03595559845559845,
+          "psi_contribution": 0.0005386124770191259
+        },
+        {
+          "bucket": "11414",
+          "development_count": 62,
+          "holdout_count": 97,
+          "development_share": 0.016533333333333334,
+          "holdout_share": 0.023407335907335906,
+          "psi_contribution": 0.0023579767288521413
+        },
+        {
+          "bucket": "11415",
+          "development_count": 7,
+          "holdout_count": 17,
+          "development_share": 0.0018666666666666666,
+          "holdout_share": 0.004102316602316602,
+          "psi_contribution": 0.0016521264954210693
+        },
+        {
+          "bucket": "11416",
+          "development_count": 50,
+          "holdout_count": 54,
+          "development_share": 0.013333333333333334,
+          "holdout_share": 0.013030888030888031,
+          "psi_contribution": 6.93206699668924e-06
+        },
+        {
+          "bucket": "11417",
+          "development_count": 81,
+          "holdout_count": 68,
+          "development_share": 0.0216,
+          "holdout_share": 0.016409266409266408,
+          "psi_contribution": 0.0014051586538380407
+        },
+        {
+          "bucket": "11418",
+          "development_count": 49,
+          "holdout_count": 59,
+          "development_share": 0.013066666666666667,
+          "holdout_share": 0.014237451737451737,
+          "psi_contribution": 9.841813682624072e-05
+        },
+        {
+          "bucket": "11419",
+          "development_count": 66,
+          "holdout_count": 87,
+          "development_share": 0.0176,
+          "holdout_share": 0.020994208494208494,
+          "psi_contribution": 0.000590813590606459
+        },
+        {
+          "bucket": "11420",
+          "development_count": 99,
+          "holdout_count": 120,
+          "development_share": 0.0264,
+          "holdout_share": 0.02895752895752896,
+          "psi_contribution": 0.00023517547211956193
+        },
+        {
+          "bucket": "11421",
+          "development_count": 65,
+          "holdout_count": 88,
+          "development_share": 0.017333333333333333,
+          "holdout_share": 0.021235521235521235,
+          "psi_contribution": 0.0007819071497929824
+        },
+        {
+          "bucket": "11422",
+          "development_count": 81,
+          "holdout_count": 95,
+          "development_share": 0.0216,
+          "holdout_share": 0.022924710424710424,
+          "psi_contribution": 7.832847894529937e-05
+        },
+        {
+          "bucket": "11423",
+          "development_count": 74,
+          "holdout_count": 80,
+          "development_share": 0.019733333333333332,
+          "holdout_share": 0.019305019305019305,
+          "psi_contribution": 9.162975473386934e-06
+        },
+        {
+          "bucket": "11426",
+          "development_count": 66,
+          "holdout_count": 56,
+          "development_share": 0.0176,
+          "holdout_share": 0.013513513513513514,
+          "psi_contribution": 0.0010630002766675855
+        },
+        {
+          "bucket": "11427",
+          "development_count": 58,
+          "holdout_count": 49,
+          "development_share": 0.015466666666666667,
+          "holdout_share": 0.011824324324324325,
+          "psi_contribution": 0.0009626678082033022
+        },
+        {
+          "bucket": "11428",
+          "development_count": 43,
+          "holdout_count": 56,
+          "development_share": 0.011466666666666667,
+          "holdout_share": 0.013513513513513514,
+          "psi_contribution": 0.0003292511452718123
+        },
+        {
+          "bucket": "11429",
+          "development_count": 76,
+          "holdout_count": 87,
+          "development_share": 0.020266666666666665,
+          "holdout_share": 0.020994208494208494,
+          "psi_contribution": 2.5533238850042444e-05
+        },
+        {
+          "bucket": "11432",
+          "development_count": 61,
+          "holdout_count": 96,
+          "development_share": 0.016266666666666665,
+          "holdout_share": 0.023166023166023165,
+          "psi_contribution": 0.0024064639391832327
+        },
+        {
+          "bucket": "11433",
+          "development_count": 103,
+          "holdout_count": 103,
+          "development_share": 0.027466666666666667,
+          "holdout_share": 0.024855212355212354,
+          "psi_contribution": 0.0002561677155814438
+        },
+        {
+          "bucket": "11434",
+          "development_count": 169,
+          "holdout_count": 190,
+          "development_share": 0.045066666666666665,
+          "holdout_share": 0.04584942084942085,
+          "psi_contribution": 1.4108778214008762e-05
+        },
+        {
+          "bucket": "11435",
+          "development_count": 66,
+          "holdout_count": 68,
+          "development_share": 0.0176,
+          "holdout_share": 0.016409266409266408,
+          "psi_contribution": 8.209519273519563e-05
+        },
+        {
+          "bucket": "11436",
+          "development_count": 70,
+          "holdout_count": 100,
+          "development_share": 0.018666666666666668,
+          "holdout_share": 0.02413127413127413,
+          "psi_contribution": 0.0013859421384720112
+        },
+        {
+          "bucket": "11691",
+          "development_count": 75,
+          "holdout_count": 100,
+          "development_share": 0.02,
+          "holdout_share": 0.02413127413127413,
+          "psi_contribution": 0.0007669526314809183
+        },
+        {
+          "bucket": "11692",
+          "development_count": 31,
+          "holdout_count": 32,
+          "development_share": 0.008266666666666667,
+          "holdout_share": 0.007722007722007722,
+          "psi_contribution": 3.7124533468762274e-05
+        },
+        {
+          "bucket": "11693",
+          "development_count": 25,
+          "holdout_count": 26,
+          "development_share": 0.006666666666666667,
+          "holdout_share": 0.006274131274131274,
+          "psi_contribution": 2.4091280794112456e-05
+        },
+        {
+          "bucket": "11694",
+          "development_count": 40,
+          "holdout_count": 38,
+          "development_share": 0.010666666666666666,
+          "holdout_share": 0.00916988416988417,
+          "psi_contribution": 0.00022320629627048416
+        },
+        {
+          "bucket": "11697",
+          "development_count": 27,
+          "holdout_count": 24,
+          "development_share": 0.0072,
+          "holdout_share": 0.005791505791505791,
+          "psi_contribution": 0.0003016286715154707
+        },
+        {
+          "bucket": "unseen",
+          "development_count": 0,
+          "holdout_count": 0,
+          "development_share": 0.0,
+          "holdout_share": 0.0,
+          "psi_contribution": 1.23752519604562e-06
+        },
+        {
+          "bucket": "missing",
+          "development_count": 0,
+          "holdout_count": 0,
+          "development_share": 0.0,
+          "holdout_share": 0.0,
+          "psi_contribution": 1.23752519604562e-06
+        }
+      ]
+    }
+  },
+  "rerun_command": "uv run --locked python -B -m assignment_4.analyze_results"
+}

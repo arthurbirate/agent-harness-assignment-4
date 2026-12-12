@@ -1,0 +1,52 @@
+{
+  "run": "03",
+  "config": "assignment_4/experiments/03_logistic_log_areas.json",
+  "folds": [
+    {
+      "validation_month": "2025-03",
+      "training_rows": 1233,
+      "validation_rows": 587,
+      "brier_loss": 0.19289189803821016
+    },
+    {
+      "validation_month": "2025-04",
+      "training_rows": 1820,
+      "validation_rows": 629,
+      "brier_loss": 0.1948417351462001
+    },
+    {
+      "validation_month": "2025-05",
+      "training_rows": 2449,
+      "validation_rows": 662,
+      "brier_loss": 0.19055495391493898
+    },
+    {
+      "validation_month": "2025-06",
+      "training_rows": 3111,
+      "validation_rows": 639,
+      "brier_loss": 0.19665577627959377
+    }
+  ],
+  "mean_brier_loss": 0.19373609084473575,
+  "fits": 32,
+  "best_hyperparameters": {
+    "C": 0.9846738873614566,
+    "solver": "lbfgs",
+    "l1_ratio": 0.0,
+    "max_iter": 1000
+  },
+  "sampled_c_values": [
+    0.0745934328572655,
+    56.69849511478853,
+    4.5705630998014515,
+    0.9846738873614566,
+    0.006026889128682512,
+    0.0060252157362038605,
+    0.0019517224641449498,
+    21.42302175774105
+  ],
+  "logistic_mean_brier_loss": 0.19571384332080696,
+  "improvement_over_logistic": 0.0019777524760712095,
+  "elapsed_seconds": 5.014438199999859,
+  "rerun_command": "uv run --locked python -m assignment_4.run_experiment --config \"assignment_4/experiments/03_logistic_log_areas.json\""
+}

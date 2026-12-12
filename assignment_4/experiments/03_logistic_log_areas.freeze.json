@@ -1,0 +1,19 @@
+{
+  "model_version": "queens-2025-run03-v1",
+  "selected_run": "03",
+  "dataset": "data/processed/development.csv",
+  "training_window": {"start_inclusive": "2025-01-01", "end_exclusive": "2025-07-01"},
+  "expected_training_rows": 3750,
+  "pluto_version": "24v2",
+  "features": ["building_age", "building_type", "zip_code", "residential_unit_count", "building_floor_area", "lot_area"],
+  "estimator": "LogisticRegression",
+  "model": {"C": 0.9846738873614566, "solver": "lbfgs", "l1_ratio": 0.0, "max_iter": 1000},
+  "preprocessing": {"scale_numeric": true, "log_areas": true},
+  "preprocessing_steps": {
+    "areas": ["impute", "log1p", "scale"],
+    "numeric": ["impute", "scale"],
+    "categorical": ["normalize_missing", "impute", "encode"]
+  },
+  "calibration": "none",
+  "classification_threshold": 0.5
+}

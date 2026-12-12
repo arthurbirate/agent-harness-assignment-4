@@ -1,0 +1,204 @@
+{
+  "model_version": "queens-2025-run03-v1",
+  "model_sha256": "6a26e4bd88f641cb5191743d42d96b99d02497771079537ab5e770f10276c8c0",
+  "freeze_config_sha256": "b1576c6db9115c794dc115febf5e833b87196536b708b9cabd1a50cc7fa455ca",
+  "threshold": 0.5,
+  "dataset_verification": {
+    "expected": {
+      "eligible_2025": 7908,
+      "labeled_2025": 7894,
+      "development_rows": 3750,
+      "development_class_1_share": "54.1%",
+      "holdout_rows": 4144,
+      "holdout_class_1_share": "53.1%"
+    },
+    "actual": {
+      "eligible_2025": 7908,
+      "labeled_2025": 7894,
+      "development_rows": 3750,
+      "development_class_1_share": "54.1%",
+      "holdout_rows": 4144,
+      "holdout_class_1_share": "53.1%"
+    },
+    "join_counts": {
+      "In date range": 27258,
+      "Queens": 27258,
+      "Categories 01\u201303": 16341,
+      "Price at least $10,000": 7918,
+      "Exact repeated rows flagged (kept)": 0,
+      "Matched to PLUTO": 7908,
+      "Unmatched to PLUTO": 10,
+      "Valid PLUTO ZIP (eligible)": 7908,
+      "Missing or invalid PLUTO ZIP": 0
+    },
+    "development_byte_identical": true,
+    "development_csv_sha256": "08e24e9c81d909e2354e309cc150e713de4990e14d81ac219c8b744f63d13f54",
+    "freeze_config_sha256": "b1576c6db9115c794dc115febf5e833b87196536b708b9cabd1a50cc7fa455ca",
+    "model_sha256": "6a26e4bd88f641cb5191743d42d96b99d02497771079537ab5e770f10276c8c0",
+    "full_year_csv_sha256": "5d2a1be674f157048eeb9249c5212f93be24f026cf0b53c01ad65a40b0c65c9b",
+    "holdout_class_1_count": 2200,
+    "development_class_1_count": 2030,
+    "rebuild_command": "uv run --locked python -m assignment_4.build_final_dataset"
+  },
+  "rows": 4144,
+  "model_fits": 0,
+  "date_range": [
+    "2025-07-01",
+    "2025-12-31"
+  ],
+  "model": {
+    "brier_loss": 0.18679528518744515,
+    "roc_auc": 0.788900579872802,
+    "log_loss": 0.5547630474329548,
+    "accuracy": 0.7188706563706564,
+    "precision": 0.7241229969683846,
+    "recall": 0.76,
+    "confusion_matrix_actual_rows_predicted_columns_0_1": [
+      [
+        1307,
+        637
+      ],
+      [
+        528,
+        1672
+      ]
+    ]
+  },
+  "monthly": [
+    {
+      "month": "2025-07",
+      "rows": 705,
+      "brier_loss": 0.18539092674165195,
+      "benchmark_brier_loss": 0.24754579669030735
+    },
+    {
+      "month": "2025-08",
+      "rows": 626,
+      "brier_loss": 0.19212209656195467,
+      "benchmark_brier_loss": 0.24840705999290025
+    },
+    {
+      "month": "2025-09",
+      "rows": 683,
+      "brier_loss": 0.18122618715966266,
+      "benchmark_brier_loss": 0.24898516479583538
+    },
+    {
+      "month": "2025-10",
+      "rows": 746,
+      "brier_loss": 0.17883844530551588,
+      "benchmark_brier_loss": 0.2498246196008341
+    },
+    {
+      "month": "2025-11",
+      "rows": 615,
+      "brier_loss": 0.19888270053421764,
+      "benchmark_brier_loss": 0.2515068184281843
+    },
+    {
+      "month": "2025-12",
+      "rows": 769,
+      "brier_loss": 0.18674486236621093,
+      "benchmark_brier_loss": 0.24885972316139285
+    }
+  ],
+  "mean_monthly_brier_loss": 0.18720086977820227,
+  "benchmark": {
+    "constant_probability": 0.5413333333333333,
+    "brier_loss": 0.24915503389103388,
+    "roc_auc": 0.5,
+    "log_loss": 0.6914572960434597,
+    "accuracy": 0.5308880308880309,
+    "precision": 0.5308880308880309,
+    "recall": 1.0,
+    "confusion_matrix_actual_rows_predicted_columns_0_1": [
+      [
+        0,
+        1944
+      ],
+      [
+        0,
+        2200
+      ]
+    ]
+  },
+  "mean_predicted_probability": 0.5375459243562553,
+  "observed_class_1_share": 0.5308880308880309,
+  "calibration_bins": [
+    {
+      "lower": 0.0,
+      "upper": 0.1,
+      "count": 109,
+      "mean_probability": 0.0653434377769773,
+      "observed_share": 0.045871559633027525
+    },
+    {
+      "lower": 0.1,
+      "upper": 0.2,
+      "count": 311,
+      "mean_probability": 0.15101645679555106,
+      "observed_share": 0.1157556270096463
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.3,
+      "count": 398,
+      "mean_probability": 0.2529498874876966,
+      "observed_share": 0.2185929648241206
+    },
+    {
+      "lower": 0.3,
+      "upper": 0.4,
+      "count": 476,
+      "mean_probability": 0.35063443040772846,
+      "observed_share": 0.3403361344537815
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.5,
+      "count": 541,
+      "mean_probability": 0.4493388667890591,
+      "observed_share": 0.4399260628465804
+    },
+    {
+      "lower": 0.5,
+      "upper": 0.6,
+      "count": 556,
+      "mean_probability": 0.5499034223354813,
+      "observed_share": 0.5701438848920863
+    },
+    {
+      "lower": 0.6,
+      "upper": 0.7,
+      "count": 525,
+      "mean_probability": 0.64875046641859,
+      "observed_share": 0.6457142857142857
+    },
+    {
+      "lower": 0.7,
+      "upper": 0.8,
+      "count": 493,
+      "mean_probability": 0.7484360183952037,
+      "observed_share": 0.7647058823529411
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.9,
+      "count": 466,
+      "mean_probability": 0.8501679347351173,
+      "observed_share": 0.8583690987124464
+    },
+    {
+      "lower": 0.9,
+      "upper": 1.0,
+      "count": 269,
+      "mean_probability": 0.9343341055035852,
+      "observed_share": 0.8884758364312267
+    }
+  ],
+  "predictions": "data/processed/run03_holdout_predictions.csv",
+  "predictions_sha256": "e8aaad7c50a3a186b8bb6adad0b389d76fabf9ab4ef3925745ea2555a6d03276",
+  "calibration_plot": "assignment_4/experiments/03_logistic_log_areas.holdout.calibration.png",
+  "scoring_command": "uv run --locked --with matplotlib python -B -m assignment_4.evaluate_holdout",
+  "rerun_command": "uv run --locked --with matplotlib python -B -m assignment_4.evaluate_holdout --report-only"
+}

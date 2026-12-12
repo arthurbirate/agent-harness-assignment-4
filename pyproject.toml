@@ -1,0 +1,22 @@
+[project]
+name = "agent-harness-machine-learning-build"
+version = "0.1.0"
+description = "Predict above-median Queens residential sales using PLUTO features"
+readme = "README.md"
+authors = [
+    { name = "arthurbirate" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "mcp",
+    "openai",
+    "openpyxl==3.1.5",
+    "pandas==3.1.2",
+    "pydantic",
+    "scikit-learn==1.10.0",
+    "scipy==1.18.1",
+]
+
+
+[tool.uv]
+package = false

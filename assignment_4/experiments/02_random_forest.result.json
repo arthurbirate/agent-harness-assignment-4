@@ -1,0 +1,144 @@
+{
+  "run": "02",
+  "config": "assignment_4/experiments/02_random_forest.json",
+  "folds": [
+    {
+      "validation_month": "2025-03",
+      "training_rows": 1233,
+      "validation_rows": 587,
+      "brier_loss": 0.20296354535369435
+    },
+    {
+      "validation_month": "2025-04",
+      "training_rows": 1820,
+      "validation_rows": 629,
+      "brier_loss": 0.19969272332424115
+    },
+    {
+      "validation_month": "2025-05",
+      "training_rows": 2449,
+      "validation_rows": 662,
+      "brier_loss": 0.18822702014571885
+    },
+    {
+      "validation_month": "2025-06",
+      "training_rows": 3111,
+      "validation_rows": 639,
+      "brier_loss": 0.19652835562840093
+    }
+  ],
+  "mean_brier_loss": 0.1968529111130138,
+  "fits": 64,
+  "best_hyperparameters": {
+    "n_estimators": 100,
+    "min_samples_leaf": 5,
+    "max_features": 0.5,
+    "max_depth": 8,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "sampled_candidates": [
+    {
+      "n_estimators": 100,
+      "min_samples_leaf": 20,
+      "max_features": "sqrt",
+      "max_depth": null
+    },
+    {
+      "n_estimators": 200,
+      "min_samples_leaf": 10,
+      "max_features": 0.5,
+      "max_depth": 4
+    },
+    {
+      "n_estimators": 200,
+      "min_samples_leaf": 20,
+      "max_features": "sqrt",
+      "max_depth": 12
+    },
+    {
+      "n_estimators": 200,
+      "min_samples_leaf": 2,
+      "max_features": 1.0,
+      "max_depth": 12
+    },
+    {
+      "n_estimators": 300,
+      "min_samples_leaf": 10,
+      "max_features": 0.5,
+      "max_depth": 8
+    },
+    {
+      "n_estimators": 100,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": 4
+    },
+    {
+      "n_estimators": 100,
+      "min_samples_leaf": 2,
+      "max_features": 1.0,
+      "max_depth": null
+    },
+    {
+      "n_estimators": 300,
+      "min_samples_leaf": 5,
+      "max_features": 1.0,
+      "max_depth": 8
+    },
+    {
+      "n_estimators": 100,
+      "min_samples_leaf": 10,
+      "max_features": 1.0,
+      "max_depth": 8
+    },
+    {
+      "n_estimators": 100,
+      "min_samples_leaf": 10,
+      "max_features": 0.5,
+      "max_depth": 4
+    },
+    {
+      "n_estimators": 100,
+      "min_samples_leaf": 5,
+      "max_features": 0.5,
+      "max_depth": 8
+    },
+    {
+      "n_estimators": 100,
+      "min_samples_leaf": 10,
+      "max_features": "sqrt",
+      "max_depth": 12
+    },
+    {
+      "n_estimators": 200,
+      "min_samples_leaf": 20,
+      "max_features": 0.5,
+      "max_depth": 12
+    },
+    {
+      "n_estimators": 200,
+      "min_samples_leaf": 2,
+      "max_features": 1.0,
+      "max_depth": null
+    },
+    {
+      "n_estimators": 200,
+      "min_samples_leaf": 5,
+      "max_features": 1.0,
+      "max_depth": 12
+    },
+    {
+      "n_estimators": 200,
+      "min_samples_leaf": 5,
+      "max_features": 1.0,
+      "max_depth": 8
+    }
+  ],
+  "benchmark_mean_brier_loss": 0.24780085183277212,
+  "improvement_over_benchmark": 0.050947940719758306,
+  "logistic_mean_brier_loss": 0.19571384332080696,
+  "improvement_over_logistic": -0.0011390677922068493,
+  "elapsed_seconds": 35.32110880000255,
+  "rerun_command": "uv run --locked python -m assignment_4.run_experiment --config \"assignment_4/experiments/02_random_forest.json\""
+}

@@ -1,0 +1,78 @@
+{
+  "model_version": "queens-2025-run03-v1",
+  "selected_run": "03",
+  "dataset": "data/processed/development.csv",
+  "training_window": {
+    "start_inclusive": "2025-01-01",
+    "end_exclusive": "2025-07-01"
+  },
+  "expected_training_rows": 3750,
+  "pluto_version": "24v2",
+  "features": [
+    "building_age",
+    "building_type",
+    "zip_code",
+    "residential_unit_count",
+    "building_floor_area",
+    "lot_area"
+  ],
+  "estimator": "LogisticRegression",
+  "model": {
+    "C": 0.9846738873614566,
+    "solver": "lbfgs",
+    "l1_ratio": 0.0,
+    "max_iter": 1000
+  },
+  "preprocessing": {
+    "scale_numeric": true,
+    "log_areas": true
+  },
+  "preprocessing_steps": {
+    "areas": [
+      "impute",
+      "log1p",
+      "scale"
+    ],
+    "numeric": [
+      "impute",
+      "scale"
+    ],
+    "categorical": [
+      "normalize_missing",
+      "impute",
+      "encode"
+    ]
+  },
+  "calibration": "none",
+  "classification_threshold": 0.5,
+  "freeze_config": "assignment_4/experiments/03_logistic_log_areas.freeze.json",
+  "freeze_config_sha256": "b1576c6db9115c794dc115febf5e833b87196536b708b9cabd1a50cc7fa455ca",
+  "model_artifact": "assignment_4/artifacts/queens-2025-run03-v1.joblib",
+  "model_sha256": "6a26e4bd88f641cb5191743d42d96b99d02497771079537ab5e770f10276c8c0",
+  "development_csv_sha256": "08e24e9c81d909e2354e309cc150e713de4990e14d81ac219c8b744f63d13f54",
+  "observed_training_date_range": [
+    "2025-01-02",
+    "2025-06-30"
+  ],
+  "training_rows": 3750,
+  "fit_counts": {
+    "benchmark_and_search": 164,
+    "development_review": 4,
+    "final_training": 1
+  },
+  "fit_seconds": 0.17894280000473373,
+  "dependency_versions": {
+    "python": "3.14.6",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "joblib": "1.6.0",
+    "openpyxl": "3.1.5"
+  },
+  "reload_verification": {
+    "rows": 3750,
+    "exact_probabilities": true,
+    "exact_classes": true
+  }
+}

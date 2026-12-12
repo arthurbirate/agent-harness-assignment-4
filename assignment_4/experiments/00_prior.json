@@ -1,0 +1,7 @@
+{
+  "run": "00",
+  "estimator": "DummyClassifier",
+  "strategy": "prior",
+  "dataset": "data/processed/development.csv",
+  "expectation": "Each validation probability will equal that fold's training class 1 share. The four monthly Brier losses and their equally weighted mean should reproduce the benchmark in A3.md to five decimal places."
+}

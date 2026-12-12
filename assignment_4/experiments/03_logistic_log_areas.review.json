@@ -1,0 +1,96 @@
+{
+  "additional_fits": 4,
+  "validation_rows": 2517,
+  "threshold": 0.5,
+  "mean_monthly_brier_loss": 0.19373609084473575,
+  "pooled_brier_loss": 0.19372006996016655,
+  "roc_auc": 0.7698037461424381,
+  "log_loss": 0.5723967221444005,
+  "precision": 0.7265680056377731,
+  "recall": 0.7427953890489913,
+  "confusion_matrix_actual_rows_predicted_columns_0_1": [
+    [
+      741,
+      388
+    ],
+    [
+      357,
+      1031
+    ]
+  ],
+  "mean_predicted_probability": 0.5396502357506937,
+  "observed_class_1_share": 0.5514501390544299,
+  "calibration_bins": [
+    {
+      "lower": 0.0,
+      "upper": 0.1,
+      "count": 61,
+      "mean_probability": 0.06843927112346164,
+      "observed_share": 0.04918032786885246
+    },
+    {
+      "lower": 0.1,
+      "upper": 0.2,
+      "count": 186,
+      "mean_probability": 0.15167048067380043,
+      "observed_share": 0.15053763440860216
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.3,
+      "count": 266,
+      "mean_probability": 0.25365954934418,
+      "observed_share": 0.2894736842105263
+    },
+    {
+      "lower": 0.3,
+      "upper": 0.4,
+      "count": 287,
+      "mean_probability": 0.35037988601117803,
+      "observed_share": 0.3519163763066202
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.5,
+      "count": 298,
+      "mean_probability": 0.45354439420091625,
+      "observed_share": 0.4966442953020134
+    },
+    {
+      "lower": 0.5,
+      "upper": 0.6,
+      "count": 332,
+      "mean_probability": 0.5504078775655817,
+      "observed_share": 0.5512048192771084
+    },
+    {
+      "lower": 0.6,
+      "upper": 0.7,
+      "count": 328,
+      "mean_probability": 0.6473422150434166,
+      "observed_share": 0.7164634146341463
+    },
+    {
+      "lower": 0.7,
+      "upper": 0.8,
+      "count": 303,
+      "mean_probability": 0.748555791209262,
+      "observed_share": 0.759075907590759
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.9,
+      "count": 292,
+      "mean_probability": 0.8474438130938722,
+      "observed_share": 0.8116438356164384
+    },
+    {
+      "lower": 0.9,
+      "upper": 1.0,
+      "count": 164,
+      "mean_probability": 0.9353401311717935,
+      "observed_share": 0.8902439024390244
+    }
+  ],
+  "elapsed_seconds": 1.574104499995883
+}

@@ -1,0 +1,46 @@
+{
+  "run": "00",
+  "config": "assignment_4/experiments/00_prior.json",
+  "folds": [
+    {
+      "validation_month": "2025-03",
+      "training_rows": 1233,
+      "validation_rows": 587,
+      "training_class_1_count": 642,
+      "validation_class_1_count": 326,
+      "predicted_class_1_probability": 0.5206812652068127,
+      "brier_loss": 0.248137625738318
+    },
+    {
+      "validation_month": "2025-04",
+      "training_rows": 1820,
+      "validation_rows": 629,
+      "training_class_1_count": 968,
+      "validation_class_1_count": 347,
+      "predicted_class_1_probability": 0.5318681318681319,
+      "brier_loss": 0.24772236865320255
+    },
+    {
+      "validation_month": "2025-05",
+      "training_rows": 2449,
+      "validation_rows": 662,
+      "training_class_1_count": 1315,
+      "validation_class_1_count": 364,
+      "predicted_class_1_probability": 0.5369538587178441,
+      "brier_loss": 0.24768136611012367
+    },
+    {
+      "validation_month": "2025-06",
+      "training_rows": 3111,
+      "validation_rows": 639,
+      "training_class_1_count": 1679,
+      "validation_class_1_count": 351,
+      "predicted_class_1_probability": 0.5396978463516554,
+      "brier_loss": 0.24766204682944432
+    }
+  ],
+  "mean_brier_loss": 0.24780085183277212,
+  "fits": 4,
+  "elapsed_seconds": 0.02762539999821456,
+  "rerun_command": "uv run --locked python -m assignment_4.run_experiment --config \"assignment_4/experiments/00_prior.json\""
+}

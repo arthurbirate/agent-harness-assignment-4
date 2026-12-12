@@ -1,0 +1,4 @@
+assignment_4/experiments/*.json -text
+assignment_4/artifacts/*.json -text
+*.joblib binary
+*.png binary

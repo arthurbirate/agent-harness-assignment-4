@@ -1,0 +1,19 @@
+{
+  "run": "04",
+  "estimator": "LogisticRegression",
+  "dataset": "data/processed/development.csv",
+  "logistic_result": "01_logistic.result.json",
+  "expectation": "Dropping lot area may have a small effect on Brier loss if building floor area captures much of the same size information.",
+  "features": ["building_age", "building_type", "zip_code", "residential_unit_count", "building_floor_area"],
+  "preprocessing": {"scale_numeric": true, "log_areas": false},
+  "model": {"solver": "lbfgs", "l1_ratio": 0.0, "max_iter": 1000},
+  "search": {
+    "c_min": 0.001,
+    "c_max": 100.0,
+    "n_iter": 8,
+    "random_state": 42,
+    "n_jobs": 2,
+    "refit": false,
+    "scoring": "neg_brier_score"
+  }
+}
